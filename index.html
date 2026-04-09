@@ -1,0 +1,1524 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Fragenkatalog SEO & GEO — GASAG × MIBOVEN</title>
+  <meta name="description" content="Strukturierter Fragenkatalog zur Vorbereitung des GASAG SEO- und GEO-Mandats. Alle Eingaben bleiben lokal im Browser." />
+  <style>
+    /* ================================
+       MIBOVEN CORPORATE IDENTITY
+       ================================ */
+    :root {
+      --petrol: #6F9295;
+      --petrol-dark: #567478;
+      --pinie: #9DAA95;
+      --dunkel-petrol: #1A2628;
+      --dunkel-petrol-soft: #243336;
+      --hellgrau: #E4EBEB;
+      --mittelgrau: #A8BDBE;
+      --bg: #F7F9F9;
+      --bg-card: #FFFFFF;
+      --text: #1A2628;
+      --text-soft: #4A5C5F;
+      --text-mute: #7A8C8F;
+      --border: #D8E2E2;
+      --border-strong: #B8C8C9;
+      --danger: #B22222;
+      --warn: #C97A2E;
+      --ok: #4A7A5C;
+      --shadow-sm: 0 1px 2px rgba(26, 38, 40, 0.04);
+      --shadow-md: 0 4px 16px rgba(26, 38, 40, 0.06);
+      --shadow-lg: 0 12px 40px rgba(26, 38, 40, 0.10);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+      letter-spacing: 0.015em;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* ============ HEADER ============ */
+    header.site-header {
+      background: var(--dunkel-petrol);
+      border-bottom: 3px solid var(--petrol);
+      padding: 1.5rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: var(--shadow-md);
+    }
+
+    .header-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .brand-name {
+      font-size: 0.75rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: var(--petrol);
+    }
+
+    .brand-title {
+      font-size: 1.1rem;
+      font-weight: 300;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--hellgrau);
+    }
+
+    .progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      min-width: 260px;
+    }
+
+    .progress-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--mittelgrau);
+      white-space: nowrap;
+    }
+
+    .progress-bar {
+      flex: 1;
+      height: 6px;
+      background: var(--dunkel-petrol-soft);
+      border-radius: 3px;
+      overflow: hidden;
+      min-width: 100px;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--petrol), var(--pinie));
+      border-radius: 3px;
+      transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      width: 0%;
+    }
+
+    .progress-count {
+      font-size: 0.8rem;
+      font-weight: 400;
+      color: var(--hellgrau);
+      min-width: 55px;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ============ MAIN CONTAINER ============ */
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem 5rem;
+    }
+
+    /* ============ INTRO CARD ============ */
+    .intro {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--petrol);
+      padding: 2.5rem 3rem;
+      margin-bottom: 2.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .intro h1 {
+      font-size: 2rem;
+      font-weight: 200;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--dunkel-petrol);
+      margin-bottom: 0.5rem;
+      line-height: 1.2;
+    }
+
+    .intro .subtitle {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--petrol);
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+    }
+
+    .intro p {
+      color: var(--text-soft);
+      margin-bottom: 1rem;
+      max-width: 68ch;
+    }
+
+    .intro p:last-child { margin-bottom: 0; }
+
+    /* ============ PRIVACY NOTICE ============ */
+    .privacy-notice {
+      background: #F0F4F4;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--pinie);
+      padding: 1.5rem 2rem;
+      margin-bottom: 2.5rem;
+      font-size: 0.9rem;
+    }
+
+    .privacy-notice summary {
+      cursor: pointer;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      font-size: 0.8rem;
+      color: var(--dunkel-petrol);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .privacy-notice summary::before {
+      content: "▸";
+      color: var(--pinie);
+      transition: transform 0.2s;
+      display: inline-block;
+    }
+
+    .privacy-notice[open] summary::before { transform: rotate(90deg); }
+
+    .privacy-notice summary::-webkit-details-marker { display: none; }
+
+    .privacy-notice[open] summary {
+      margin-bottom: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .privacy-notice .content {
+      color: var(--text-soft);
+      line-height: 1.7;
+    }
+
+    .privacy-notice .content p { margin-bottom: 0.75rem; }
+    .privacy-notice .content p:last-child { margin-bottom: 0; }
+
+    .privacy-notice .content strong {
+      color: var(--dunkel-petrol);
+      font-weight: 400;
+    }
+
+    /* ============ FILTER BAR ============ */
+    .filter-bar {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filter-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--text-mute);
+      font-weight: 400;
+    }
+
+    .filter-buttons {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: transparent;
+      border: 1px solid var(--border-strong);
+      color: var(--text-soft);
+      padding: 0.5rem 1rem;
+      font-size: 0.75rem;
+      font-family: inherit;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-weight: 400;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--petrol);
+      color: var(--dunkel-petrol);
+    }
+
+    .filter-btn.active {
+      background: var(--dunkel-petrol);
+      border-color: var(--dunkel-petrol);
+      color: var(--hellgrau);
+    }
+
+    /* ============ BLOCK STRUCTURE ============ */
+    .block {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      margin-bottom: 2rem;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .block-header {
+      background: linear-gradient(135deg, var(--dunkel-petrol), var(--dunkel-petrol-soft));
+      color: var(--hellgrau);
+      padding: 1.75rem 2.5rem;
+      cursor: pointer;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      transition: background 0.2s;
+    }
+
+    .block-header:hover {
+      background: linear-gradient(135deg, #233337, var(--dunkel-petrol));
+    }
+
+    .block-header-left {
+      display: flex;
+      align-items: baseline;
+      gap: 1.25rem;
+      flex: 1;
+    }
+
+    .block-letter {
+      font-size: 2rem;
+      font-weight: 200;
+      color: var(--petrol);
+      min-width: 1.5em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .block-title {
+      font-size: 1.05rem;
+      font-weight: 300;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+    }
+
+    .block-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.75rem;
+      color: var(--mittelgrau);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .block-status {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .toggle-icon {
+      color: var(--petrol);
+      font-size: 1.2rem;
+      transition: transform 0.3s;
+      display: inline-block;
+    }
+
+    .block.open .toggle-icon { transform: rotate(90deg); }
+
+    .block-body {
+      display: none;
+      padding: 2rem 2.5rem 2.5rem;
+      animation: fadeIn 0.3s ease;
+    }
+
+    .block.open .block-body { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .block-intro {
+      color: var(--text-mute);
+      font-style: italic;
+      font-size: 0.9rem;
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* ============ QUESTION ============ */
+    .question {
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--border);
+      transition: opacity 0.2s;
+    }
+
+    .question:last-child { border-bottom: none; padding-bottom: 0; }
+
+    .question.hidden { display: none; }
+
+    .q-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .q-number {
+      font-family: "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.75rem;
+      color: var(--petrol);
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      padding-top: 0.15rem;
+      min-width: 3ch;
+    }
+
+    .q-text {
+      font-size: 1rem;
+      font-weight: 400;
+      color: var(--dunkel-petrol);
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .q-badge {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      padding: 0.25rem 0.6rem;
+      border: 1px solid;
+      font-weight: 500;
+      white-space: nowrap;
+      border-radius: 2px;
+    }
+
+    .q-badge.muss { color: var(--danger); border-color: var(--danger); background: rgba(178, 34, 34, 0.05); }
+    .q-badge.soll { color: var(--warn); border-color: var(--warn); background: rgba(201, 122, 46, 0.05); }
+    .q-badge.nice { color: var(--petrol); border-color: var(--petrol); background: rgba(111, 146, 149, 0.05); }
+
+    .q-why {
+      font-size: 0.82rem;
+      color: var(--text-mute);
+      font-style: italic;
+      line-height: 1.6;
+      margin: 0.5rem 0 1rem;
+      padding-left: calc(3ch + 1rem);
+    }
+
+    .q-why strong {
+      color: var(--pinie);
+      font-style: normal;
+      font-weight: 500;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      margin-right: 0.5rem;
+    }
+
+    .q-input-wrap {
+      padding-left: calc(3ch + 1rem);
+    }
+
+    /* ============ INPUTS ============ */
+    textarea, input[type="text"], select {
+      width: 100%;
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 300;
+      color: var(--dunkel-petrol);
+      background: #FAFBFB;
+      border: 1px solid var(--border);
+      padding: 0.85rem 1rem;
+      transition: all 0.2s;
+      resize: vertical;
+      line-height: 1.6;
+    }
+
+    textarea { min-height: 80px; }
+
+    textarea:focus, input[type="text"]:focus, select:focus {
+      outline: none;
+      border-color: var(--petrol);
+      background: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(111, 146, 149, 0.12);
+    }
+
+    textarea.filled, input[type="text"].filled, select.filled {
+      background: #FFFFFF;
+      border-color: var(--pinie);
+      border-left-width: 3px;
+    }
+
+    /* ============ MULTIPLE CHOICE ============ */
+    .mc-options {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .mc-option {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      padding: 0.75rem 1rem;
+      background: #FAFBFB;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.15s;
+      font-size: 0.9rem;
+    }
+
+    .mc-option:hover {
+      border-color: var(--petrol);
+      background: #FFFFFF;
+    }
+
+    .mc-option input[type="radio"], .mc-option input[type="checkbox"] {
+      margin-top: 0.2rem;
+      accent-color: var(--petrol);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .mc-option.selected {
+      background: #FFFFFF;
+      border-color: var(--pinie);
+      border-left-width: 3px;
+    }
+
+    .mc-option span { color: var(--dunkel-petrol); line-height: 1.5; }
+
+    .mc-freetext {
+      margin-top: 0.75rem;
+      display: none;
+    }
+
+    .mc-freetext.visible { display: block; }
+
+    /* ============ ACTION BAR (STICKY FOOTER) ============ */
+    .action-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: var(--dunkel-petrol);
+      border-top: 3px solid var(--petrol);
+      padding: 1rem 2rem;
+      box-shadow: 0 -4px 20px rgba(26, 38, 40, 0.15);
+      z-index: 99;
+    }
+
+    .action-bar-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .save-status {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--mittelgrau);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+    }
+
+    .save-indicator {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--pinie);
+      flex-shrink: 0;
+    }
+
+    .save-indicator.saving {
+      background: var(--warn);
+      animation: pulse 1s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+
+    .actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      font-family: inherit;
+      font-size: 0.75rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      padding: 0.75rem 1.25rem;
+      border: 1px solid;
+      cursor: pointer;
+      transition: all 0.2s;
+      white-space: nowrap;
+      background: transparent;
+    }
+
+    .btn-secondary {
+      border-color: var(--mittelgrau);
+      color: var(--hellgrau);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--petrol);
+      color: var(--petrol);
+    }
+
+    .btn-primary {
+      background: var(--petrol);
+      border-color: var(--petrol);
+      color: var(--dunkel-petrol);
+      font-weight: 500;
+    }
+
+    .btn-primary:hover {
+      background: var(--pinie);
+      border-color: var(--pinie);
+    }
+
+    /* ============ TOAST ============ */
+    .toast {
+      position: fixed;
+      bottom: 6rem;
+      right: 2rem;
+      background: var(--dunkel-petrol);
+      border: 1px solid var(--petrol);
+      border-left: 4px solid var(--pinie);
+      color: var(--hellgrau);
+      padding: 1rem 1.5rem;
+      font-size: 0.85rem;
+      box-shadow: var(--shadow-lg);
+      transform: translateX(calc(100% + 3rem));
+      transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      z-index: 200;
+      max-width: 360px;
+    }
+
+    .toast.show { transform: translateX(0); }
+
+    /* ============ FOOTER SPACER ============ */
+    .footer-spacer { height: 6rem; }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 720px) {
+      header.site-header { padding: 1rem 1.25rem; }
+      .header-inner { gap: 1rem; }
+      .progress-wrap { min-width: 100%; }
+      main { padding: 1.5rem 1.25rem 5rem; }
+      .intro { padding: 1.75rem 1.5rem; }
+      .intro h1 { font-size: 1.5rem; }
+      .block-header { padding: 1.25rem 1.5rem; }
+      .block-letter { font-size: 1.5rem; }
+      .block-title { font-size: 0.95rem; }
+      .block-body { padding: 1.5rem; }
+      .q-why, .q-input-wrap { padding-left: 0; }
+      .action-bar { padding: 0.75rem 1rem; }
+      .actions { width: 100%; }
+      .btn { flex: 1; padding: 0.65rem 0.75rem; font-size: 0.7rem; }
+    }
+
+    /* ============ PRINT STYLES (für PDF-Export) ============ */
+    @media print {
+      @page {
+        size: A4;
+        margin: 18mm 15mm 18mm 15mm;
+      }
+
+      body {
+        background: white;
+        color: #1A2628;
+        font-size: 10pt;
+      }
+
+      header.site-header, .action-bar, .toast, .filter-bar,
+      .privacy-notice, .toggle-icon {
+        display: none !important;
+      }
+
+      main {
+        max-width: none;
+        padding: 0;
+      }
+
+      .intro {
+        border: none;
+        border-top: 3pt solid #1A2628;
+        border-bottom: 1pt solid #6F9295;
+        padding: 0 0 12pt 0;
+        margin-bottom: 16pt;
+        box-shadow: none;
+        page-break-after: avoid;
+      }
+
+      .intro h1 { font-size: 18pt; }
+      .intro .subtitle { font-size: 9pt; }
+      .intro p { font-size: 9pt; }
+
+      .block {
+        border: none;
+        margin-bottom: 12pt;
+        box-shadow: none;
+        page-break-inside: avoid;
+      }
+
+      .block-header {
+        background: #1A2628 !important;
+        color: #E4EBEB !important;
+        padding: 8pt 12pt;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .block-header .block-meta { display: none; }
+
+      .block-body {
+        display: block !important;
+        padding: 12pt 0 0 0;
+        page-break-inside: auto;
+      }
+
+      .question {
+        padding: 8pt 0;
+        border-bottom: 0.5pt solid #D8E2E2;
+        page-break-inside: avoid;
+      }
+
+      .q-text { font-size: 10pt; font-weight: 500; }
+      .q-why { font-size: 8pt; padding-left: 0; }
+      .q-input-wrap { padding-left: 0; }
+
+      textarea, input[type="text"], select {
+        border: 0.5pt solid #B8C8C9;
+        background: white !important;
+        font-size: 9pt;
+        padding: 4pt 6pt;
+      }
+
+      textarea { min-height: auto; }
+
+      .mc-option {
+        background: white !important;
+        border: 0.5pt solid #B8C8C9;
+        padding: 4pt 8pt;
+        font-size: 9pt;
+      }
+
+      .q-badge {
+        background: white !important;
+        font-size: 7pt;
+        padding: 1pt 4pt;
+      }
+
+      /* Leere Antwortfelder werden sichtbar gemacht für Ausdruck */
+      textarea:empty::before,
+      input[type="text"]:empty::before {
+        content: "—";
+        color: #999;
+      }
+
+      .footer-spacer { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =================== HEADER =================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-name">Milantjew Bolat Ventures</div>
+        <div class="brand-title">Fragenkatalog GASAG</div>
+      </div>
+      <div class="progress-wrap">
+        <span class="progress-label">Fortschritt</span>
+        <div class="progress-bar"><div class="progress-bar-fill" id="progressFill"></div></div>
+        <span class="progress-count" id="progressCount">0 / 65</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- =================== MAIN =================== -->
+  <main>
+
+    <!-- ========== INTRO ========== -->
+    <section class="intro">
+      <div class="subtitle">SEO- & GEO-Strategie · Vorbereitung Mandat · April 2026</div>
+      <h1>Fragenkatalog</h1>
+      <p>Dieser Katalog ergänzt unsere extern recherchierte SEO- und GEO-Strategieanalyse um internes GASAG-Wissen, das öffentlich nicht zugänglich ist. Ziel ist ein belastbares Audit, ein Strategiepapier mit Roadmap und eine Pitch-Unterlage für das Entscheider-Gespräch.</p>
+      <p>Die Fragen sind in neun thematische Blöcke gegliedert. Jede Frage ist mit einer Prioritätsstufe versehen: <strong style="color:var(--danger);">MUSS-HABEN</strong> (kritisch), <strong style="color:var(--warn);">SOLL-HABEN</strong> (wichtig) und <strong style="color:var(--petrol);">NICE-TO-HAVE</strong> (ergänzend). Im ersten Durchgang reichen die MUSS-HABEN-Fragen aus — alles Weitere kann nachgeliefert werden.</p>
+      <p style="color:var(--petrol); font-weight:400;">Ihre Eingaben werden automatisch nach jeder Änderung lokal gespeichert. Nichts wird automatisch an uns übertragen — dazu gleich mehr.</p>
+    </section>
+
+    <!-- ========== PRIVACY NOTICE ========== -->
+    <details class="privacy-notice" id="privacyNotice">
+      <summary>Datenschutz-Hinweis · Wie werden Ihre Antworten behandelt?</summary>
+      <div class="content">
+        <p><strong>Diese Seite speichert Ihre Antworten ausschließlich lokal in Ihrem Browser.</strong> Es gibt keinen Server, keine Datenbank und keine automatische Übertragung an MIBOVEN, GASAG oder Dritte. Die Seite ist eine rein statische HTML-Datei ohne Backend.</p>
+        <p><strong>Wie funktioniert das technisch?</strong> Ihre Eingaben werden im <em>localStorage</em> Ihres Browsers gespeichert — einem Bereich, auf den nur diese Webseite Zugriff hat. Wenn Sie die Seite später erneut öffnen (im selben Browser und auf demselben Gerät), sind Ihre Antworten wieder da. Wenn Sie den Browser-Cache löschen oder das Gerät wechseln, sind die Daten weg.</p>
+        <p><strong>Wie kommen Ihre Antworten zu MIBOVEN?</strong> Nur aktiv: Über die Buttons <em>„JSON exportieren"</em> oder <em>„PDF drucken"</em>. Beide erzeugen eine Datei, die Sie anschließend per E-Mail an uns schicken können. Ohne diesen aktiven Export gelangt keine einzige Ihrer Eingaben zu uns.</p>
+        <p><strong>Tracking, Cookies, Analytics?</strong> Nichts davon. Diese Seite lädt keine externen Skripte, setzt keine Cookies, verwendet kein Google Analytics, kein Facebook-Pixel, keine Fonts von externen Servern. Alle Styles und Schriften sind lokal in der HTML-Datei enthalten.</p>
+        <p><strong>Verantwortlich im Sinne der DSGVO</strong> für diese Erhebung (sobald Sie uns Ihre Antworten aktiv zusenden): Milantjew Bolat Ventures GmbH, Ansbacher Str. 60, 10777 Berlin, vertreten durch den Geschäftsführer Mete Aykut Bolat, mab@miboven.com, +49 174 3009799.</p>
+      </div>
+    </details>
+
+    <!-- ========== FILTER BAR ========== -->
+    <div class="filter-bar">
+      <span class="filter-label">Anzeigen</span>
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Alle Fragen</button>
+        <button class="filter-btn" data-filter="muss">Nur MUSS</button>
+        <button class="filter-btn" data-filter="open">Nur unbeantwortete</button>
+      </div>
+    </div>
+
+    <!-- ========== BLOCKS (wird per JS gerendert) ========== -->
+    <div id="blocks"></div>
+
+    <div class="footer-spacer"></div>
+  </main>
+
+  <!-- =================== STICKY ACTION BAR =================== -->
+  <div class="action-bar">
+    <div class="action-bar-inner">
+      <div class="save-status">
+        <span class="save-indicator" id="saveIndicator"></span>
+        <span id="saveStatusText">Automatisch gespeichert</span>
+      </div>
+      <div class="actions">
+        <button class="btn btn-secondary" onclick="clearAll()">Alles löschen</button>
+        <button class="btn btn-secondary" onclick="exportJSON()">JSON exportieren</button>
+        <button class="btn btn-primary" onclick="window.print()">PDF drucken / speichern</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =================== TOAST =================== -->
+  <div class="toast" id="toast"></div>
+
+  <!-- =================== DATA & LOGIC =================== -->
+  <script>
+  // ============ FRAGEN-DATENSTRUKTUR ============
+  // type: "text" (Freitext), "mc-single" (Radio), "mc-multi" (Checkbox mit optionalem Freitext)
+  // prio: "muss" | "soll" | "nice"
+
+  const catalog = [
+    {
+      id: "A",
+      title: "Projekt- und Zielkontext",
+      intro: "Bevor wir in die Details gehen: Wir möchten verstehen, was GASAG mit einer SEO- und GEO-Initiative tatsächlich erreichen will — damit unser Audit und unsere Strategie auf das richtige Ziel einzahlen.",
+      questions: [
+        { id: "A01", text: "Was ist der konkrete Anlass, dass GASAG jetzt in SEO und GEO investieren will?",
+          why: "Hilft uns zu verstehen, ob es ein auslösendes Ereignis gab (Sichtbarkeitsverlust, Wettbewerberdruck, interne Transformation, neuer CMO) oder eine längerfristige strategische Entscheidung ist.",
+          prio: "muss", type: "mc-multi",
+          options: ["Sichtbarkeitsverlust / Ranking-Einbrüche", "Wettbewerberdruck (z.B. Vattenfall, Enpal)", "Interne Transformation / Repositionierung", "Neuer CMO oder neue Marketingführung", "Budgetplanung für das Geschäftsjahr", "Reaktion auf KI-Suchmaschinen-Trend", "Sonstiges (bitte erläutern)"] },
+        { id: "A02", text: "Welche drei Ziele soll die Initiative in den kommenden 12 Monaten erreichen — priorisiert?",
+          why: "Typisch: Neukundengewinnung, Retention, Markenpositionierung, Cross-Selling Wärmepumpe/Solar, Recruiting. Die Priorisierung bestimmt, welche Keywords und Content-Felder wir nach oben ziehen.",
+          prio: "muss", type: "text" },
+        { id: "A03", text: "Gibt es konkrete KPIs, an denen Erfolg gemessen wird?",
+          why: "Beispiele: Leads/Monat, organischer Traffic, Sichtbarkeitsindex, Marktanteil, Cost-per-Lead, Wechselbewegungen. Konkrete Zielwerte helfen, die Roadmap direkt zu kalibrieren.",
+          prio: "muss", type: "text" },
+        { id: "A04", text: "Welche bisherigen Maßnahmen in SEO, SEA oder Content haben funktioniert — und welche nicht?",
+          why: "Zeigt uns, wo intern schon Learnings existieren. Wir wollen nicht Empfehlungen aussprechen, die GASAG bereits erfolglos versucht hat.",
+          prio: "soll", type: "text" },
+        { id: "A05", text: "Gibt es Tabu-Themen oder rote Linien — Themen, Formulierungen oder Kanäle, die bewusst nicht bespielt werden?",
+          why: "Energieversorger haben oft politisch sensible Themen (Preisbremse, Grundversorgung, Kohleausstieg), die intern abgestimmt sind.",
+          prio: "soll", type: "text" },
+        { id: "A06", text: "Sind Ziel-KPIs intern bereits quantifiziert — Sichtbarkeitsindex, Traffic, Leads, Marktanteil?",
+          why: "Ergänzt A03: Wenn konkrete Zielwerte existieren, ziehen wir sie direkt in die Roadmap. Wenn nicht, schlagen wir welche aus Benchmarks vor.",
+          prio: "soll", type: "text" },
+        { id: "A07", text: "Welche drei Handlungsfelder haben aus GASAG-Sicht die höchste Dringlichkeit — unabhängig von unserer externen Analyse?",
+          why: "Unsere Sicht ist datengetrieben, aber möglicherweise nicht deckungsgleich mit interner Priorisierung. Wir wollen beide Perspektiven nebeneinander legen.",
+          prio: "muss", type: "text" },
+      ]
+    },
+    {
+      id: "B",
+      title: "Digitales Ökosystem und Domains",
+      intro: "Wir haben bereits acht Domains der GASAG-Gruppe identifiziert, brauchen aber die vollständige Übersicht und den strategischen Kontext.",
+      questions: [
+        { id: "B01", text: "Welche Web-Präsenzen betreibt die GASAG-Gruppe insgesamt — mit jeweiligem Zweck?",
+          why: "Wir kennen aktuell: gasag.de, gasag-gruppe.de, nbb-netzgesellschaft.de, energie-brandenburg.de, bas-kundenservice.de, gasagdeals.de, energieportal.gasag.de. Gibt es weitere? Landing-Pages für Kampagnen? Microsites? B2B-spezifische Domains?",
+          prio: "muss", type: "text" },
+        { id: "B02", text: "Ist eine Konsolidierung dieser Domains geplant oder werden sie bewusst getrennt gehalten?",
+          why: "Entscheidet, ob unsere Strategie eine Konsolidierung empfehlen darf. Multi-Domain-Setups verursachen SEO-Streueffekte, die wir entweder reduzieren oder ausnutzen können.",
+          prio: "muss", type: "mc-single",
+          options: ["Konsolidierung ist geplant", "Trennung ist bewusst und soll bleiben", "Noch nicht entschieden", "Weiß ich nicht"] },
+        { id: "B03", text: "Welches Content-Management-System und welcher Hosting-Anbieter wird für gasag.de verwendet?",
+          why: "Manche CMS erlauben Schema.org-Markup, strukturierte Daten und schnelle Content-Iterationen besser als andere. Bestimmt unsere Umsetzungsgeschwindigkeit.",
+          prio: "muss", type: "mc-single",
+          options: ["WordPress", "TYPO3", "Contentful / Storyblok / Headless CMS", "Custom-Eigenentwicklung", "Adobe Experience Manager", "Sitecore", "Weiß ich nicht", "Sonstiges (bitte erläutern)"] },
+        { id: "B04", text: "Gibt es bereits Core-Web-Vitals-Messungen für gasag.de und die Tochter-Domains?",
+          why: "Wir werden das selbst prüfen, aber wenn interne Daten (Search Console, Analytics, RUM-Tools) existieren, sparen wir Zeit.",
+          prio: "soll", type: "mc-single",
+          options: ["Ja, werden laufend überwacht", "Ja, aber nur punktuell gemessen", "Nein", "Weiß ich nicht"] },
+        { id: "B05", text: "Wird gasag.de oder eine der Tochter-Domains gerade relauncht oder steht ein Relaunch in den kommenden 12 Monaten bevor?",
+          why: "Ein bevorstehender Relaunch ändert unsere Empfehlungen grundlegend — vieles lohnt sich dann nicht vor dem Relaunch.",
+          prio: "muss", type: "mc-single",
+          options: ["Ja, Relaunch läuft bereits", "Ja, Relaunch ist in Planung (innerhalb 12 Monate)", "Nein, kein Relaunch geplant", "Noch nicht entschieden"] },
+        { id: "B06", text: "Gibt es einen Redirect-Plan oder eine 301-Strategie aus früheren Umzügen, die wir kennen sollten?",
+          why: "Hilft, Alt-Lasten und potenzielle SEO-Risiken früh zu identifizieren.",
+          prio: "nice", type: "text" },
+        { id: "B07", text: "Gibt es eine interne SEO- oder Content-Abstimmung zwischen gasag.de, gasag-gruppe.de, nbb-netzgesellschaft.de und energie-brandenburg.de — oder agieren die Domains unabhängig?",
+          why: "Multi-Domain-Setups ohne zentrale Steuerung führen zu internem Ranking-Wettbewerb (Keyword-Kannibalisierung).",
+          prio: "soll", type: "mc-single",
+          options: ["Zentrale Abstimmung besteht", "Einzelne Abstimmung auf Ad-hoc-Basis", "Keine Abstimmung, Domains agieren unabhängig", "Weiß ich nicht"] },
+      ]
+    },
+    {
+      id: "C",
+      title: "Content, Magazin und Redaktion",
+      intro: "Unser Research zeigt erhebliche Content-Lücken gegenüber Wettbewerbern. Wir wollen verstehen, wie Content bei GASAG heute produziert wird — bevor wir Empfehlungen für mehr Output machen.",
+      questions: [
+        { id: "C01", text: "Wie viele Artikel umfasst das gasag.de/magazin/ aktuell, und wie viele werden pro Monat neu veröffentlicht?",
+          why: "Liefert uns eine konkrete Produktionskapazität, mit der wir unsere Empfehlungen kalibrieren. Unser externer Research schätzt 30–60 Artikel — wir brauchen die präzise Zahl.",
+          prio: "muss", type: "text" },
+        { id: "C02", text: "Wer schreibt die Magazinartikel — internes Team, externe Redaktion, Agentur, oder ein Mix?",
+          why: "Entscheidet, ob wir Empfehlungen für ein Content-Team, einen Redaktionsplan oder Agentur-Briefings formulieren.",
+          prio: "muss", type: "mc-multi",
+          options: ["Internes Marketing-/Kommunikations-Team", "Externe Redaktion / Freelancer", "Agentur (z.B. SUCHMEISTEREI oder andere)", "KI-gestützte Content-Produktion", "Mischmodell"] },
+        { id: "C03", text: "Gibt es einen Redaktionsplan, Themenkalender oder eine Content-Strategie in dokumentierter Form?",
+          why: "Wenn ja, wollen wir ihn sehen. Wenn nein, ist das eine unserer ersten Empfehlungen.",
+          prio: "soll", type: "mc-single",
+          options: ["Ja, dokumentiert und aktiv gepflegt", "Ja, aber nicht konsequent gepflegt", "Nein, wir arbeiten ad hoc", "Weiß ich nicht"] },
+        { id: "C04", text: "Welche Artikel ranken aktuell am besten? Welche generieren die meisten Leads oder Conversions?",
+          why: "Hilft uns, die Content-Typen zu identifizieren, die bei GASAG funktionieren — und daraus Muster für neue Content-Felder abzuleiten.",
+          prio: "muss", type: "text" },
+        { id: "C05", text: "Gibt es einen Freigabeprozess für Content, und wie lange dauert er von Idee bis Veröffentlichung?",
+          why: "Bestimmt, wie ambitioniert wir unsere Content-Output-Empfehlungen machen können.",
+          prio: "muss", type: "mc-single",
+          options: ["Unter 1 Woche", "1–2 Wochen", "2–4 Wochen", "Mehr als 4 Wochen", "Kein festgelegter Prozess"] },
+        { id: "C06", text: "Werden Content-Inhalte juristisch oder von der Unternehmenskommunikation gegengelesen?",
+          why: "Bei Energieversorgern typisch — und wichtig für die Iterationsgeschwindigkeit.",
+          prio: "soll", type: "mc-multi",
+          options: ["Juristische Prüfung standardmäßig", "Unternehmenskommunikation prüft", "Nur bei sensiblen Themen", "Keine formelle Prüfung"] },
+        { id: "C07", text: "Gibt es Autorenprofile oder benannte Experten, die Artikel zeichnen — mit sichtbarer Bio auf der Website?",
+          why: "E-E-A-T-Kernfaktor. Wenn es keine Autorenprofile gibt, ist das eine Quick-Win-Empfehlung.",
+          prio: "soll", type: "mc-single",
+          options: ["Ja, mit sichtbarer Bio", "Ja, aber ohne vollständige Bio", "Nein, Artikel erscheinen anonym oder als \"GASAG Redaktion\"", "Weiß ich nicht"] },
+        { id: "C08", text: "Existiert ein aktueller, gepflegter Wikipedia-Eintrag zu GASAG? Wer ist intern dafür verantwortlich?",
+          why: "Wikipedia ist eine der wichtigsten Trainingsquellen für Sprachmodelle und ein wesentlicher GEO-Faktor.",
+          prio: "soll", type: "text" },
+        { id: "C09", text: "Werden Zertifizierungen und Siegel (ISO 50001, TÜV, ok-power, Grüner Strom Label, Focus-Money) prominent auf der Website dargestellt — und wo?",
+          why: "E-E-A-T-Signale sind bei YMYL-Themen wie Energie ein harter Rankingfaktor. Sichtbare Trust-Siegel haben direkten Einfluss auf Google-Rankings und KI-Empfehlungen.",
+          prio: "muss", type: "text" },
+      ]
+    },
+    {
+      id: "D",
+      title: "Agentur- und Dienstleister-Landschaft",
+      intro: "Wir haben öffentlich SUCHMEISTEREI Berlin als Partner identifiziert. Wir wollen verstehen, wer konkret welche Leistungen verantwortet — ohne bestehende Partnerschaften zu stören.",
+      questions: [
+        { id: "D01", text: "Welche Agenturen, Freelancer oder externen Dienstleister arbeiten aktuell an SEO, SEA, Content oder Analytics für GASAG?",
+          why: "Wir wollen wissen, wer im Raum sitzt. Unser Angebot ergänzt bestehende Partner, es ersetzt sie nicht — außer Sie möchten das explizit anders.",
+          prio: "muss", type: "text" },
+        { id: "D02", text: "Welche Leistungen übernimmt SUCHMEISTEREI Berlin konkret — SEO, SEA, Content, Analytics, alles?",
+          why: "Wir haben ein öffentliches Testimonial gefunden, aber nicht den Leistungsumfang.",
+          prio: "muss", type: "mc-multi",
+          options: ["SEO (organische Suche)", "SEA (Google Ads, Bing Ads)", "Content-Produktion", "Analytics / Tracking", "Social Media", "Programmatic Advertising", "Anderes / Unklar"] },
+        { id: "D03", text: "Wie zufrieden sind Sie mit der aktuellen Agentur-Zusammenarbeit — und wo sehen Sie Lücken?",
+          why: "Hilft uns zu verstehen, ob wir als Ergänzung, Alternative oder strategische Überbau-Beratung positioniert werden sollen.",
+          prio: "soll", type: "text" },
+        { id: "D04", text: "Gibt es laufende Rahmenverträge oder Kündigungsfristen, die wir beim Start eines neuen Mandats berücksichtigen müssen?",
+          why: "Rein praktisch: Falls unsere Empfehlungen bestehende Verträge berühren, müssen wir Timing und Übergabe sauber planen.",
+          prio: "nice", type: "text" },
+        { id: "D05", text: "Welche Tool-Verträge sind aktuell aktiv — Sistrix, Ahrefs, Semrush, Peec AI, Search Console, Analytics?",
+          why: "Manche Empfehlungen setzen bestimmte Tools voraus. Wenn diese lizenziert sind, sparen wir Kosten.",
+          prio: "muss", type: "mc-multi",
+          options: ["Sistrix", "Ahrefs", "Semrush", "Ryte", "Screaming Frog", "Google Search Console", "Google Analytics 4", "Matomo", "Peec AI / Otterly / Profound (GEO-Tools)", "Keines dieser Tools", "Weiß ich nicht"] },
+      ]
+    },
+    {
+      id: "E",
+      title: "Interne Teams und Verantwortlichkeiten",
+      intro: "Wir haben über OMR Jobs gesehen, dass GASAG aktuell Marketing-Positionen ausschreibt. Uns interessiert, wie das Marketing-Team heute aufgestellt ist.",
+      questions: [
+        { id: "E01", text: "Wie ist das Marketing- und Kommunikations-Team bei GASAG heute organisiert — welche Rollen, wie viele Personen?",
+          why: "Wir wollen Empfehlungen machen, die das bestehende Team befähigen, nicht ersetzen.",
+          prio: "muss", type: "text" },
+        { id: "E02", text: "Gibt es bereits eine dedizierte SEO- oder Digital-Marketing-Rolle? Wenn ja, an wen berichtet sie?",
+          why: "Zeigt, ob SEO als eigenständige Disziplin strategisch verankert ist oder im Online-Marketing-Mix untergeht.",
+          prio: "muss", type: "text" },
+        { id: "E03", text: "Welche neuen Stellen im Online-Marketing werden aktuell ausgeschrieben — Expansion oder Nachbesetzungen?",
+          why: "Expansion bedeutet strategisches Wachstum; Nachbesetzung bedeutet Fluktuation. Beeinflusst den Pitch-Frame.",
+          prio: "soll", type: "mc-single",
+          options: ["Expansion / neues Headcount", "Nachbesetzung", "Mischung aus beidem", "Keine offenen Stellen aktuell"] },
+        { id: "E04", text: "Gibt es den \"GASAG-PowerRoom\" oder einen Newsroom als integrierte redaktionelle Einheit? Wie ist er aufgestellt?",
+          why: "Ein Newsroom ist eine starke Produktionsbasis, die wir für GEO-Content nutzen könnten.",
+          prio: "soll", type: "text" },
+        { id: "E05", text: "Wer ist im internen Team der primäre Ansprechpartner für dieses Projekt, und wer hat das finale Entscheidungs-Mandat?",
+          why: "Rein praktisch für die Zusammenarbeit — wir wollen keine Zeit verlieren, weil Empfehlungen von einer Person gegeben und von einer anderen gestoppt werden.",
+          prio: "muss", type: "text" },
+      ]
+    },
+    {
+      id: "F",
+      title: "Tools, Daten und Tracking",
+      intro: "Für ein belastbares Audit brauchen wir Zugang zu internen Performance-Daten — oder zumindest Exporte.",
+      questions: [
+        { id: "F01", text: "Haben Sie Google Search Console und Google Analytics 4 aktiv eingerichtet? Können wir Lese-Zugriff oder Datenexporte erhalten?",
+          why: "Ohne diese beiden Quellen arbeiten wir nur mit externen Schätzungen.",
+          prio: "muss", type: "mc-single",
+          options: ["Ja, Lese-Zugriff ist möglich", "Ja, aber nur Datenexporte", "Ja, beides vorhanden aber kein Zugriff für Dritte", "Nein, nicht eingerichtet", "Weiß ich nicht"] },
+        { id: "F02", text: "Welche SEO-Tools sind aktuell lizenziert — Sistrix, Ahrefs, Semrush, Ryte, Screaming Frog?",
+          why: "Wir wollen vorhandene Lizenzen nutzen statt Doppelkäufe vorzuschlagen und brauchen den historischen Sichtbarkeitsverlauf.",
+          prio: "muss", type: "text" },
+        { id: "F03", text: "Gibt es bereits GEO-spezifisches Monitoring — Peec AI, Profound, Otterly, eigene Tracking-Skripte für KI-Antworten?",
+          why: "Wir vermuten nein — und genau darin liegt unsere First-Mover-Chance. Aber wir müssen es fragen.",
+          prio: "muss", type: "mc-single",
+          options: ["Ja, wir nutzen GEO-Monitoring-Tools", "Nein, noch nicht", "Thema ist intern bekannt, aber nicht umgesetzt", "Weiß ich nicht"] },
+        { id: "F04", text: "Gibt es aus NIS2- oder KRITIS-Gründen Einschränkungen, welche Marketing-Tools eingesetzt werden dürfen?",
+          why: "Echtes Risiko bei kritischer Infrastruktur. Manche US-basierten Tools sind politisch heikel. Wir wollen keine Compliance-Probleme verursachen.",
+          prio: "muss", type: "text" },
+        { id: "F05", text: "Welche Marketing-Automatisierung und welches CRM werden eingesetzt?",
+          why: "Content-Empfehlungen müssen zur Lead-Capture- und Nurturing-Infrastruktur passen.",
+          prio: "soll", type: "mc-single",
+          options: ["Salesforce", "HubSpot", "Pipedrive", "SAP C4C / Marketing Cloud", "Eigenlösung", "Keine CRM-/MA-Plattform", "Weiß ich nicht"] },
+        { id: "F06", text: "Gibt es historische Dashboards oder Reportings, die wir als Baseline nutzen können?",
+          why: "Ein Vorher-Nachher-Vergleich braucht eine dokumentierte Ausgangslage.",
+          prio: "soll", type: "text" },
+        { id: "F07", text: "Hat GASAG bereits eigene Tests in KI-Antwortsystemen durchgeführt — welche Queries, welche Ergebnisse?",
+          why: "Wir werden einen erweiterten Test durchführen, aber interne Erfahrungen wollen wir einbeziehen.",
+          prio: "nice", type: "text" },
+        { id: "F08", text: "Gibt es aktuelle Backlink-Analysen, Domain-Authority-Reports oder Link-Audits aus den letzten 12 Monaten?",
+          why: "Backlinks bleiben ein wichtiger SEO-Faktor. Für die Gap-Analyse brauchen wir die aktuelle Linkprofil-Qualität.",
+          prio: "soll", type: "mc-single",
+          options: ["Ja, regelmäßige Analysen", "Ja, aber älter als 6 Monate", "Nein", "Weiß ich nicht"] },
+        { id: "F09", text: "Ist Google Analytics 4 aktuell im Einsatz, und wurde eine DSGVO-konforme Konfiguration geprüft — oder steht ein Wechsel zu Matomo im Raum?",
+          why: "Für KRITIS-Betreiber ist die NIS2-konforme Tool-Wahl ein harter Faktor. Matomo ist unsere Default-Empfehlung.",
+          prio: "muss", type: "mc-single",
+          options: ["GA4 im Einsatz, DSGVO-konfiguriert", "GA4 im Einsatz, DSGVO-Prüfung offen", "Matomo im Einsatz", "Wechsel zu Matomo ist im Gespräch", "Weder noch", "Weiß ich nicht"] },
+      ]
+    },
+    {
+      id: "G",
+      title: "Marke, Zielgruppen und Wettbewerb",
+      intro: "Unser Research identifiziert Vattenfall, E.ON, EnBW, Enpal und die Berliner Stadtwerke als Hauptwettbewerber. Wir wollen die interne GASAG-Sicht verstehen.",
+      questions: [
+        { id: "G01", text: "Wer sind aus GASAG-Sicht die drei wichtigsten Wettbewerber in Berlin und bundesweit?",
+          why: "Unsere externe Sicht deckt sich oft nicht mit der internen Wahrnehmung. Wir wollen Empfehlungen gegen die Konkurrenten formulieren, die intern als Bedrohung wahrgenommen werden.",
+          prio: "muss", type: "text" },
+        { id: "G02", text: "Welche Kundensegmente haben die höchste strategische Priorität?",
+          why: "Bestimmt, welche Keyword-Cluster und Content-Felder wir in den Vordergrund stellen.",
+          prio: "muss", type: "mc-multi",
+          options: ["Privatkunden (Single-/Mehrpersonen-Haushalte)", "Wohnungswirtschaft", "Geschäftskunden (KMU)", "Großkunden / Industrie", "Umzugskunden", "Umweltbewusste Kunden (Ökostrom-Zielgruppe)"] },
+        { id: "G03", text: "Wie stark ist der Druck im Wechselmarkt gerade? Gibt es Kündigungswellen oder ungewöhnliche Abwanderungs-Bewegungen?",
+          why: "Bei heißem Wechselmarkt sind Retention-Content und Quick Wins in Wechsel-Keywords höchste Priorität.",
+          prio: "soll", type: "mc-single",
+          options: ["Sehr hoch — wir beobachten deutliche Abwanderung", "Erhöht", "Normal für die Branche", "Niedrig", "Weiß ich nicht"] },
+        { id: "G04", text: "Welche Brand-Werte und Kernbotschaften sind aktuell im Marketing gesetzt — gibt es ein Markenbuch oder Messaging-Framework?",
+          why: "Damit unsere SEO- und GEO-Empfehlungen tonal zur bestehenden Marke passen und nicht wie Fremdkörper wirken.",
+          prio: "soll", type: "text" },
+        { id: "G05", text: "Gibt es aktuelle NPS-, CSAT- oder Reputations-Werte, die wir kennen sollten?",
+          why: "Unser Research zeigt, dass GASAG in KI-Antworten als \"teurer Grundversorger\" positioniert wird. Interne Daten helfen, ein mögliches Reputations-Gap zu identifizieren.",
+          prio: "soll", type: "text" },
+        { id: "G06", text: "Ist die Repositionierung hin zu \"Ökostrom und Ökogas\" (siehe Meta-Title auf gasag.de) eine bewusste Marken-Strategie?",
+          why: "Das Meta-Title-Signal ist stark. Wir wollen verstehen, ob wir die Repositionierung verstärken sollen.",
+          prio: "soll", type: "mc-single",
+          options: ["Ja, bewusste und priorisierte Strategie", "Ja, aber eine von mehreren", "Teil des normalen Portfolio-Mix", "Nein, eher SEO-getrieben als strategisch", "Weiß ich nicht"] },
+        { id: "G07", text: "Wie bewertet GASAG die SEO-Konkurrenz durch Vergleichsportale wie Check24, Verivox und Finanztip?",
+          why: "Unsere KI-Sichtbarkeitstests zeigen, dass Vergleichsportale die dominanten Akteure in KI-Antworten sind.",
+          prio: "muss", type: "text" },
+        { id: "G08", text: "Welche Wettbewerber werden intern aktiv beobachtet — mit welchen Tools und in welcher Frequenz?",
+          why: "Wenn es bereits Competitor-Monitoring gibt, können wir darauf aufsetzen.",
+          prio: "soll", type: "text" },
+        { id: "G09", text: "Gibt es ein Brand-Listening oder Social-Listening-Monitoring für Erwähnungen in Medien, Foren, Vergleichsportalen?",
+          why: "Brand Mentions sind laut aktueller Ahrefs-Studie der stärkste Einflussfaktor für KI-Sichtbarkeit — stärker als Backlinks.",
+          prio: "soll", type: "mc-single",
+          options: ["Ja, aktiv mit dediziertem Tool", "Ja, ad-hoc / manuell", "Nein", "Weiß ich nicht"] },
+        { id: "G10", text: "Wird GASAG auf Vergleichsportalen wie Check24, Verivox, stromauskunft.de aktiv bespielt?",
+          why: "Vergleichsportale sind oft die erste Anlaufstelle für Wechselkunden und zugleich dominante Quellen für KI-Empfehlungen.",
+          prio: "muss", type: "mc-single",
+          options: ["Ja, aktiv mit Vertrieb und eigenen Inhalten", "Ja, aber nur mit Standard-Datenfeed", "Nein, wir sind nicht gelistet", "Weiß ich nicht"] },
+      ]
+    },
+    {
+      id: "H",
+      title: "Regulatorik, Compliance und Freigaben",
+      intro: "Energieversorger haben harte regulatorische Leitplanken. Wir wollen sicherstellen, dass unsere Empfehlungen compliant sind.",
+      questions: [
+        { id: "H01", text: "Welche Preisangaben, Tariftransparenzen und Pflichtangaben müssen auf Landingpages zwingend enthalten sein?",
+          why: "Preisangabenverordnung und EnWG §§ 40/41 sind harte Vorgaben. SEO-Landingpages müssen beides können — Conversion und Compliance.",
+          prio: "muss", type: "text" },
+        { id: "H02", text: "Gibt es interne Compliance-Richtlinien für Werbeaussagen, die wir berücksichtigen müssen?",
+          why: "Dürfen Wettbewerbs-Vergleiche beworben werden? Dürfen konkrete Euro-Einsparungen genannt werden?",
+          prio: "muss", type: "text" },
+        { id: "H03", text: "Wie ist GASAG von NIS2 und KRITIS betroffen, und welche Implikationen hat das für Marketing-Tools und Website-Betrieb?",
+          why: "NIS2 ist seit Dezember 2025 in Kraft. Wenn GASAG Tool-Kategorien ausschließen muss, betrifft das unsere Empfehlungen.",
+          prio: "muss", type: "text" },
+        { id: "H04", text: "Gibt es einen DSGVO-Verantwortlichen oder Datenschutzbeauftragten, mit dem wir Tracking- und Analytics-Fragen abstimmen müssen?",
+          why: "Cookie-Consent, Tag-Management und Third-Party-Skripte sind bei Energieversorger-Websites besonders heikel.",
+          prio: "soll", type: "text" },
+        { id: "H05", text: "Gibt es einen internen Prozess für Website- oder Content-Änderungen, der durch Rechtsabteilung oder Compliance laufen muss?",
+          why: "Bestimmt die Umsetzungsgeschwindigkeit unserer Empfehlungen.",
+          prio: "soll", type: "mc-single",
+          options: ["Ja, jede Änderung läuft durch Compliance/Recht", "Nur bei sensiblen Themen", "Nein, Marketing entscheidet autonom", "Weiß ich nicht"] },
+        { id: "H06", text: "Mit welchen Ökostrom-Labels ist der GASAG-Ökostrom zertifiziert — ok-power, Grüner Strom Label, TÜV, Naturstrom?",
+          why: "Die Repositionierung als Ökostrom-Anbieter ist stark, aber juristisch ein Minenfeld. Jedes Label hat eigene Werbe-Vorgaben.",
+          prio: "muss", type: "mc-multi",
+          options: ["ok-power", "Grüner Strom Label", "TÜV Süd Ökostrom", "Naturstrom-zertifiziert", "TÜV Nord", "Keine Zertifizierung", "Weiß ich nicht", "Sonstiges (bitte erläutern)"] },
+        { id: "H07", text: "Wurden in den letzten 24 Monaten Abmahnungen oder wettbewerbsrechtliche Verfahren gegen GASAG geführt?",
+          why: "Abmahnhistorie zeigt, welche Werbeaussagen in der Vergangenheit als problematisch galten. Leitplanke für unsere Content-Empfehlungen.",
+          prio: "soll", type: "text" },
+      ]
+    },
+    {
+      id: "I",
+      title: "Budget, Timing und Entscheidungsweg",
+      intro: "Abschließend — die rein praktischen Fragen zur Mandatsgestaltung.",
+      questions: [
+        { id: "I01", text: "Gibt es einen Budgetrahmen für diese Initiative, der bereits intern abgestimmt ist?",
+          why: "Bestimmt den Ambitionsgrad unserer Empfehlungen. 20.000 Euro erlauben andere Schritte als 200.000 Euro.",
+          prio: "muss", type: "mc-single",
+          options: ["Unter 25.000 Euro", "25.000 – 50.000 Euro", "50.000 – 100.000 Euro", "100.000 – 250.000 Euro", "Über 250.000 Euro", "Noch nicht festgelegt", "Möchte ich nicht angeben"] },
+        { id: "I02", text: "Ist das Budget für Beratung, Umsetzung und Tools separat oder als Gesamtposten ausgewiesen?",
+          why: "Beeinflusst, wie wir unser Angebot strukturieren — reine Strategieberatung, Beratung plus Umsetzungsbegleitung oder Full-Service.",
+          prio: "soll", type: "mc-single",
+          options: ["Separate Budgets", "Gesamtposten", "Noch nicht strukturiert", "Weiß ich nicht"] },
+        { id: "I03", text: "Welcher Zeithorizont ist gesetzt — wann soll die Initiative messbare Ergebnisse zeigen?",
+          why: "SEO braucht typisch 6–12 Monate. GEO kann schneller sichtbar werden. Unrealistische Erwartungen müssen wir früh thematisieren.",
+          prio: "muss", type: "mc-single",
+          options: ["Innerhalb 3 Monate", "3–6 Monate", "6–12 Monate", "12–24 Monate", "Keine feste Erwartung"] },
+        { id: "I04", text: "Wie verläuft der typische Entscheidungsweg bei GASAG für neue Dienstleister? Gibt es einen formalen Einkaufsprozess?",
+          why: "Aus der Anforderungsanalyse wissen wir, dass GASAG als KRITIS-Betreiber formalisierte Einkaufsprozesse hat.",
+          prio: "muss", type: "text" },
+        { id: "I05", text: "Wer sind die Stakeholder, die unser Audit oder Strategiepapier am Ende lesen und mitentscheiden?",
+          why: "Wir passen Ton und Tiefe der Dokumente an die Leserschaft an. CMO, CDO, Vorstand und Einkauf brauchen unterschiedliche Versionen.",
+          prio: "muss", type: "text" },
+        { id: "I06", text: "Gibt es ein Kick-off-Meeting oder einen Gesprächstermin, in dem wir diese Fragen gemeinsam durchgehen können?",
+          why: "Ein 60-Minuten-Call ist oft effizienter als ein ausgefülltes Formular.",
+          prio: "nice", type: "mc-single",
+          options: ["Ja, gerne einen Termin", "Lieber schriftlich beantworten", "Mischung — manche Fragen schriftlich, Rest im Call", "Noch unklar"] },
+      ]
+    },
+  ];
+
+  // ============ STATE ============
+  const STORAGE_KEY = "gasag_fragenkatalog_v1";
+  let answers = {};
+  let saveTimer = null;
+
+  // ============ INIT ============
+  function init() {
+    loadAnswers();
+    renderBlocks();
+    attachFilterHandlers();
+    updateProgress();
+  }
+
+  // ============ RENDER ============
+  function renderBlocks() {
+    const container = document.getElementById("blocks");
+    container.innerHTML = catalog.map(block => `
+      <section class="block" data-block-id="${block.id}">
+        <div class="block-header" onclick="toggleBlock('${block.id}')">
+          <div class="block-header-left">
+            <span class="block-letter">${block.id}</span>
+            <span class="block-title">${block.title}</span>
+          </div>
+          <div class="block-meta">
+            <span class="block-status" id="block-status-${block.id}">0 / ${block.questions.length}</span>
+            <span class="toggle-icon">▸</span>
+          </div>
+        </div>
+        <div class="block-body">
+          <p class="block-intro">${block.intro}</p>
+          ${block.questions.map(q => renderQuestion(q)).join("")}
+        </div>
+      </section>
+    `).join("");
+
+    // Input-Handler
+    document.querySelectorAll("textarea, input[type='text']").forEach(el => {
+      el.addEventListener("input", handleInput);
+    });
+    document.querySelectorAll("input[type='radio'], input[type='checkbox']").forEach(el => {
+      el.addEventListener("change", handleInput);
+    });
+  }
+
+  function renderQuestion(q) {
+    const badgeLabel = q.prio === "muss" ? "Muss-Haben" : q.prio === "soll" ? "Soll-Haben" : "Nice-to-Have";
+    let inputHTML = "";
+
+    if (q.type === "text") {
+      const val = answers[q.id]?.text || "";
+      inputHTML = `<textarea data-qid="${q.id}" data-type="text" placeholder="Ihre Antwort…">${escapeHtml(val)}</textarea>`;
+    } else if (q.type === "mc-single") {
+      const selected = answers[q.id]?.choice || "";
+      const freetext = answers[q.id]?.freetext || "";
+      const needsFreetext = q.options.some(o => o.toLowerCase().includes("erläutern") || o.toLowerCase().includes("sonstiges"));
+      inputHTML = `
+        <div class="mc-options">
+          ${q.options.map((opt, i) => `
+            <label class="mc-option ${selected === opt ? 'selected' : ''}">
+              <input type="radio" name="${q.id}" value="${escapeHtml(opt)}" data-qid="${q.id}" data-type="mc-single" ${selected === opt ? 'checked' : ''}>
+              <span>${escapeHtml(opt)}</span>
+            </label>
+          `).join("")}
+        </div>
+        ${needsFreetext ? `
+          <div class="mc-freetext ${shouldShowFreetext(selected) ? 'visible' : ''}" data-qid="${q.id}-freetext">
+            <textarea data-qid="${q.id}" data-type="mc-freetext" placeholder="Bitte erläutern…">${escapeHtml(freetext)}</textarea>
+          </div>
+        ` : ''}
+      `;
+    } else if (q.type === "mc-multi") {
+      const selected = answers[q.id]?.choices || [];
+      const freetext = answers[q.id]?.freetext || "";
+      const needsFreetext = q.options.some(o => o.toLowerCase().includes("erläutern") || o.toLowerCase().includes("sonstiges"));
+      inputHTML = `
+        <div class="mc-options">
+          ${q.options.map((opt, i) => `
+            <label class="mc-option ${selected.includes(opt) ? 'selected' : ''}">
+              <input type="checkbox" name="${q.id}" value="${escapeHtml(opt)}" data-qid="${q.id}" data-type="mc-multi" ${selected.includes(opt) ? 'checked' : ''}>
+              <span>${escapeHtml(opt)}</span>
+            </label>
+          `).join("")}
+        </div>
+        ${needsFreetext ? `
+          <div class="mc-freetext ${selected.some(s => shouldShowFreetext(s)) ? 'visible' : ''}" data-qid="${q.id}-freetext">
+            <textarea data-qid="${q.id}" data-type="mc-freetext" placeholder="Bitte erläutern…">${escapeHtml(freetext)}</textarea>
+          </div>
+        ` : ''}
+      `;
+    }
+
+    return `
+      <div class="question" data-qid="${q.id}" data-prio="${q.prio}">
+        <div class="q-header">
+          <span class="q-number">${q.id}</span>
+          <span class="q-text">${escapeHtml(q.text)}</span>
+          <span class="q-badge ${q.prio}">${badgeLabel}</span>
+        </div>
+        <div class="q-why"><strong>Warum wir fragen:</strong> ${escapeHtml(q.why)}</div>
+        <div class="q-input-wrap">${inputHTML}</div>
+      </div>
+    `;
+  }
+
+  function shouldShowFreetext(option) {
+    if (!option) return false;
+    return option.toLowerCase().includes("erläutern") || option.toLowerCase().includes("sonstiges");
+  }
+
+  function escapeHtml(str) {
+    if (str === null || str === undefined) return "";
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#039;");
+  }
+
+  // ============ INPUT HANDLING ============
+  function handleInput(event) {
+    const el = event.target;
+    const qid = el.dataset.qid;
+    const type = el.dataset.type;
+    if (!qid || !type) return;
+
+    if (!answers[qid]) answers[qid] = {};
+
+    if (type === "text") {
+      answers[qid].text = el.value;
+      if (el.value.trim()) el.classList.add("filled");
+      else el.classList.remove("filled");
+    } else if (type === "mc-single") {
+      answers[qid].choice = el.value;
+      // Update visual state
+      const questionEl = el.closest(".question");
+      questionEl.querySelectorAll(".mc-option").forEach(opt => {
+        const input = opt.querySelector("input");
+        opt.classList.toggle("selected", input.checked);
+      });
+      // Toggle freetext
+      const freetextWrap = questionEl.querySelector(`.mc-freetext`);
+      if (freetextWrap) {
+        freetextWrap.classList.toggle("visible", shouldShowFreetext(el.value));
+      }
+    } else if (type === "mc-multi") {
+      const questionEl = el.closest(".question");
+      const checked = Array.from(questionEl.querySelectorAll("input[type='checkbox']:checked")).map(i => i.value);
+      answers[qid].choices = checked;
+      // Update visual
+      questionEl.querySelectorAll(".mc-option").forEach(opt => {
+        const input = opt.querySelector("input");
+        opt.classList.toggle("selected", input.checked);
+      });
+      // Toggle freetext
+      const freetextWrap = questionEl.querySelector(`.mc-freetext`);
+      if (freetextWrap) {
+        freetextWrap.classList.toggle("visible", checked.some(c => shouldShowFreetext(c)));
+      }
+    } else if (type === "mc-freetext") {
+      answers[qid].freetext = el.value;
+    }
+
+    scheduleSave();
+    updateProgress();
+  }
+
+  // ============ SAVE ============
+  function scheduleSave() {
+    const indicator = document.getElementById("saveIndicator");
+    const text = document.getElementById("saveStatusText");
+    indicator.classList.add("saving");
+    text.textContent = "Speichert …";
+
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(() => {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          version: "1.0",
+          savedAt: new Date().toISOString(),
+          answers: answers,
+        }));
+        indicator.classList.remove("saving");
+        text.textContent = "Automatisch gespeichert";
+      } catch (e) {
+        text.textContent = "Speicherfehler";
+        console.error("localStorage save failed:", e);
+      }
+    }, 400);
+  }
+
+  function loadAnswers() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const data = JSON.parse(raw);
+        answers = data.answers || {};
+      }
+    } catch (e) {
+      console.error("localStorage load failed:", e);
+      answers = {};
+    }
+  }
+
+  // ============ PROGRESS ============
+  function isAnswered(q) {
+    const a = answers[q.id];
+    if (!a) return false;
+    if (q.type === "text") return !!(a.text && a.text.trim());
+    if (q.type === "mc-single") return !!a.choice;
+    if (q.type === "mc-multi") return !!(a.choices && a.choices.length > 0);
+    return false;
+  }
+
+  function updateProgress() {
+    let total = 0, answered = 0;
+    catalog.forEach(block => {
+      let blockAnswered = 0;
+      block.questions.forEach(q => {
+        total++;
+        if (isAnswered(q)) {
+          answered++;
+          blockAnswered++;
+        }
+      });
+      const statusEl = document.getElementById(`block-status-${block.id}`);
+      if (statusEl) statusEl.textContent = `${blockAnswered} / ${block.questions.length}`;
+    });
+    const pct = total > 0 ? (answered / total) * 100 : 0;
+    document.getElementById("progressFill").style.width = pct + "%";
+    document.getElementById("progressCount").textContent = `${answered} / ${total}`;
+  }
+
+  // ============ TOGGLE BLOCKS ============
+  function toggleBlock(blockId) {
+    const block = document.querySelector(`[data-block-id="${blockId}"]`);
+    block.classList.toggle("open");
+  }
+
+  // ============ FILTER ============
+  function attachFilterHandlers() {
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        applyFilter(btn.dataset.filter);
+      });
+    });
+  }
+
+  function applyFilter(filter) {
+    document.querySelectorAll(".question").forEach(qEl => {
+      const qid = qEl.dataset.qid;
+      const prio = qEl.dataset.prio;
+      const q = findQuestion(qid);
+      const answered = isAnswered(q);
+
+      let show = true;
+      if (filter === "muss") show = (prio === "muss");
+      else if (filter === "open") show = !answered;
+
+      qEl.classList.toggle("hidden", !show);
+    });
+
+    // Öffne alle Blöcke, wenn gefiltert wird
+    if (filter !== "all") {
+      document.querySelectorAll(".block").forEach(b => b.classList.add("open"));
+    }
+  }
+
+  function findQuestion(qid) {
+    for (const block of catalog) {
+      const q = block.questions.find(q => q.id === qid);
+      if (q) return q;
+    }
+    return null;
+  }
+
+  // ============ EXPORT ============
+  function exportJSON() {
+    const data = {
+      meta: {
+        exportedAt: new Date().toISOString(),
+        exportedAtLocal: new Date().toLocaleString("de-DE"),
+        tool: "MIBOVEN Fragenkatalog GASAG v1.1",
+        source: window.location.href,
+      },
+      summary: buildSummary(),
+      answers: buildExportAnswers(),
+    };
+
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    const timestamp = new Date().toISOString().split("T")[0];
+    a.href = url;
+    a.download = `GASAG_Fragenkatalog_${timestamp}.json`;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+
+    showToast("JSON-Export erstellt. Bitte an mab@miboven.com senden.");
+  }
+
+  function buildSummary() {
+    let total = 0, answered = 0, mussTotal = 0, mussAnswered = 0;
+    catalog.forEach(block => {
+      block.questions.forEach(q => {
+        total++;
+        if (q.prio === "muss") mussTotal++;
+        if (isAnswered(q)) {
+          answered++;
+          if (q.prio === "muss") mussAnswered++;
+        }
+      });
+    });
+    return {
+      totalQuestions: total,
+      answeredQuestions: answered,
+      completionPercent: Math.round((answered / total) * 100),
+      mussHabenTotal: mussTotal,
+      mussHabenAnswered: mussAnswered,
+      mussHabenCompletionPercent: Math.round((mussAnswered / mussTotal) * 100),
+    };
+  }
+
+  function buildExportAnswers() {
+    const out = {};
+    catalog.forEach(block => {
+      const blockKey = `${block.id}_${block.title}`;
+      out[blockKey] = {};
+      block.questions.forEach(q => {
+        const a = answers[q.id] || {};
+        const entry = {
+          question: q.text,
+          priority: q.prio,
+          answered: isAnswered(q),
+        };
+        if (q.type === "text") {
+          entry.answer = a.text || null;
+        } else if (q.type === "mc-single") {
+          entry.answer = a.choice || null;
+          if (a.freetext) entry.additionalInfo = a.freetext;
+        } else if (q.type === "mc-multi") {
+          entry.answer = a.choices || [];
+          if (a.freetext) entry.additionalInfo = a.freetext;
+        }
+        out[blockKey][q.id] = entry;
+      });
+    });
+    return out;
+  }
+
+  // ============ CLEAR ============
+  function clearAll() {
+    if (!confirm("Möchten Sie wirklich alle Antworten löschen? Diese Aktion kann nicht rückgängig gemacht werden.")) return;
+    answers = {};
+    localStorage.removeItem(STORAGE_KEY);
+    renderBlocks();
+    updateProgress();
+    showToast("Alle Antworten wurden gelöscht.");
+  }
+
+  // ============ TOAST ============
+  function showToast(message) {
+    const toast = document.getElementById("toast");
+    toast.textContent = message;
+    toast.classList.add("show");
+    setTimeout(() => toast.classList.remove("show"), 4000);
+  }
+
+  // ============ START ============
+  init();
+
+  // Initial alle gefüllten Felder markieren
+  document.querySelectorAll("textarea, input[type='text']").forEach(el => {
+    if (el.value && el.value.trim()) el.classList.add("filled");
+  });
+  </script>
+
+</body>
+</html>
